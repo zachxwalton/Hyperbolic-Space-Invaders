@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hyperbolic Space Invaders — renderer prototype</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #020410;
+        overflow: hidden;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      #game {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+        cursor: crosshair;
+      }
+      #hud {
+        position: fixed;
+        left: 10px;
+        bottom: 10px;
+        color: #8fd8ff;
+        font-size: 12px;
+        line-height: 1.5;
+        background: rgba(2, 4, 16, 0.7);
+        padding: 6px 10px;
+        border-radius: 4px;
+        white-space: pre;
+        pointer-events: none;
+        text-shadow: 0 0 6px rgba(0, 0, 0, 0.9);
+      }
+      #note {
+        position: fixed;
+        right: 10px;
+        top: 10px;
+        color: #48617a;
+        font-size: 11px;
+        background: rgba(2, 4, 16, 0.6);
+        padding: 4px 8px;
+        border-radius: 4px;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">loading…</div>
+    <div id="note">PROTOTYPE — throwaway renderer validation</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
